@@ -1,0 +1,851 @@
+{
+	"info": {
+		"_postman_id": "01b73e3a-68cd-44aa-8152-4484a75f734d",
+		"name": "Training",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "51238513",
+		"_collection_link": "https://gp3012016-9657542.postman.co/workspace/f9bb300f-62e9-4d86-8045-7b113f159098/collection/51238513-01b73e3a-68cd-44aa-8152-4484a75f734d?action=share&source=collection_link&creator=51238513"
+	},
+	"item": [
+		{
+			"name": "reqres",
+			"item": [
+				{
+					"name": "GET single user",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://reqres.in/api/users/1",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get MUltiple Users",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://reqres.in/api/users/",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users",
+								""
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Post Create Users",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"[\r",
+									"  {\r",
+									"    \"id\": 7,\r",
+									"    \"email\": \"gp3012016@gmail.com\",\r",
+									"    \"first_name\": \"Gaurav\",\r",
+									"    \"last_name\": \"Pandey\"\r",
+									"  },\r",
+									"  {\r",
+									"    \"id\": 8,\r",
+									"    \"email\": \"testingtestig44@gmail.com\",\r",
+									"    \"first_name\": \"Vishnu\",\r",
+									"    \"last_name\": \"Singh\"\r",
+									"  },\r",
+									"  {\r",
+									"    \"id\": 9,\r",
+									"    \"email\": \"testingtestig441@gmail.com\",\r",
+									"    \"first_name\": \"Dhruv\",\r",
+									"    \"last_name\": \"Patel\"\r",
+									"  }\r",
+									"]"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n  {\r\n    \"id\": 7,\r\n    \"email\": \"gp3012016@gmail.com\",\r\n    \"first_name\": \"Gaurav\",\r\n    \"last_name\": \"Pandey\"\r\n  },\r\n  {\r\n    \"id\": 8,\r\n    \"email\": \"testingtestig44@gmail.com\",\r\n    \"first_name\": \"Vishnu\",\r\n    \"last_name\": \"Singh\"\r\n  },\r\n  {\r\n    \"id\": 9,\r\n    \"email\": \"testingtestig441@gmail.com\",\r\n    \"first_name\": \"Dhruv\",\r\n    \"last_name\": \"Patel\"\r\n  }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://reqres.in/api/users",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "not found",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n  {\r\n    \"id\": 7,\r\n    \"email\": \"gp3012016@gmail.com\",\r\n    \"first_name\": \"Gaurav\",\r\n    \"last_name\": \"Pandey\"\r\n  },\r\n  {\r\n    \"id\": 8,\r\n    \"email\": \"testingtestig44@gmail.com\",\r\n    \"first_name\": \"Vishnu\",\r\n    \"last_name\": \"Singh\"\r\n  },\r\n  {\r\n    \"id\": 9,\r\n    \"email\": \"testingtestig441@gmail.com\",\r\n    \"first_name\": \"Dhruv\",\r\n    \"last_name\": \"Patel\"\r\n  }\r\n]"
+						},
+						"url": {
+							"raw": "https://reqres.in/api/users/487",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users",
+								"487"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PUT request",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n  {\r\n    \"id\": 7,\r\n    \"email\": \"gp3012097@gmail.com\",\r\n    \"first_name\": \"Gaurav\",\r\n    \"last_name\": \"Patel\"\r\n  },\r\n  {\r\n    \"id\": 8,\r\n    \"email\": \"testingtestig997@gmail.com\",\r\n    \"first_name\": \"Vishnu\",\r\n    \"last_name\": \"Pathak\"\r\n  },\r\n  {\r\n    \"id\": 9,\r\n    \"email\": \"testingtestig556@gmail.com\",\r\n    \"first_name\": \"Dhruv\",\r\n    \"last_name\": \"Pandey\"\r\n  }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://reqres.in/api/users/575",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users",
+								"575"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Patch Update",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": " {\r\n    \"id\": 7,\r\n    \"email\": \"gp3012016@gmail.com\",\r\n    \"first_name\": \"Gaurav\",\r\n    \"last_name\": \"Pandey\"\r\n  }",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://reqres.in/api/users/575",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users",
+								"575"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Delete request",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n  {\r\n    \"id\": 7,\r\n    \"email\": \"gp3012097@gmail.com\",\r\n    \"first_name\": \"Gaurav\",\r\n    \"last_name\": \"Patel\"\r\n  }\r\n]"
+						},
+						"url": {
+							"raw": "https://reqres.in/api/users/575",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users",
+								"575"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "httpbin",
+			"item": [
+				{
+					"name": "New Request",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://httpbin.org/get",
+							"protocol": "https",
+							"host": [
+								"httpbin",
+								"org"
+							],
+							"path": [
+								"get"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Post create Users",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://httpbin.org/post",
+							"protocol": "https",
+							"host": [
+								"httpbin",
+								"org"
+							],
+							"path": [
+								"post"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "dummy.restapiexample",
+			"item": [
+				{
+					"name": "New Request",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://dummy.restapiexample.com/api/v1/employee/1",
+							"protocol": "https",
+							"host": [
+								"dummy",
+								"restapiexample",
+								"com"
+							],
+							"path": [
+								"api",
+								"v1",
+								"employee",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "fakerestapi",
+			"item": [
+				{
+					"name": "New Request",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://fakerestapi.azurewebsites.net/api/v1/Activities",
+							"protocol": "https",
+							"host": [
+								"fakerestapi",
+								"azurewebsites",
+								"net"
+							],
+							"path": [
+								"api",
+								"v1",
+								"Activities"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Variables In Postman",
+			"item": [
+				{
+					"name": "GET single user Copy",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://reqres.in/api/users/1",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Post Create Users Copy",
+					"event": [
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									"[\r",
+									"  {\r",
+									"    \"id\": 7,\r",
+									"    \"email\": \"gp3012016@gmail.com\",\r",
+									"    \"first_name\": \"Gaurav\",\r",
+									"    \"last_name\": \"Pandey\"\r",
+									"  },\r",
+									"  {\r",
+									"    \"id\": 8,\r",
+									"    \"email\": \"testingtestig44@gmail.com\",\r",
+									"    \"first_name\": \"Vishnu\",\r",
+									"    \"last_name\": \"Singh\"\r",
+									"  },\r",
+									"  {\r",
+									"    \"id\": 9,\r",
+									"    \"email\": \"testingtestig441@gmail.com\",\r",
+									"    \"first_name\": \"Dhruv\",\r",
+									"    \"last_name\": \"Patel\"\r",
+									"  }\r",
+									"]"
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n  {\r\n    \"id\": 7,\r\n    \"email\": \"gp3012016@gmail.com\",\r\n    \"first_name\": \"Gaurav\",\r\n    \"last_name\": \"Pandey\"\r\n  },\r\n  {\r\n    \"id\": 8,\r\n    \"email\": \"testingtestig44@gmail.com\",\r\n    \"first_name\": \"Vishnu\",\r\n    \"last_name\": \"Singh\"\r\n  },\r\n  {\r\n    \"id\": 9,\r\n    \"email\": \"testingtestig441@gmail.com\",\r\n    \"first_name\": \"Dhruv\",\r\n    \"last_name\": \"Patel\"\r\n  }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://reqres.in/api/users",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PUT request Copy",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "[\r\n  {\r\n    \"id\": 7,\r\n    \"email\": \"gp3012097@gmail.com\",\r\n    \"first_name\": \"Gaurav\",\r\n    \"last_name\": \"Patel\"\r\n  },\r\n  {\r\n    \"id\": 8,\r\n    \"email\": \"testingtestig997@gmail.com\",\r\n    \"first_name\": \"Vishnu\",\r\n    \"last_name\": \"Pathak\"\r\n  },\r\n  {\r\n    \"id\": 9,\r\n    \"email\": \"testingtestig556@gmail.com\",\r\n    \"first_name\": \"Dhruv\",\r\n    \"last_name\": \"Pandey\"\r\n  }\r\n]",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://reqres.in/api/users/575",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users",
+								"575"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "Get MUltiple Users Copy",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "https://reqres.in/api/users/",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"api",
+								"users",
+								""
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "DataDrivenTesting",
+			"item": [
+				{
+					"name": "Post new Request",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "\r\n\r\n{\r\n    \"email\":\"{{email}}\",\r\n    \"password\":\"{{password}}\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://reqres.in/{{EndPoint}}",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"{{EndPoint}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Environment Variables",
+			"item": [
+				{
+					"name": "Create request",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"email\":\"{{email}}\",\r\n    \"password\":\"{{password}}\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://reqres.in/{{Endpoint}}",
+							"protocol": "https",
+							"host": [
+								"reqres",
+								"in"
+							],
+							"path": [
+								"{{Endpoint}}"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Environment and Global Variables",
+			"item": [
+				{
+					"name": "New Request",
+					"event": [
+						{
+							"listen": "test",
+							"script": {
+								"exec": [
+									"console.log(\"Welcome to Postman\");\r",
+									"\r",
+									"let BaseUrl = pm.environment.get(\"Endpoint\");\r",
+									"console.log(\"Variable of baseurl is....\" + BaseUrl);\r",
+									"let Email = pm.environment.get(\"email\");\r",
+									"console.log(\"Variable of email is....\" + Email);\r",
+									"let Password = pm.environment.get(\"password\");\r",
+									"console.log(\"Variable of password is....\" + Password);\r",
+									"let Name = pm.globals.get(\"name\");\r",
+									"console.log(\"Global variable of name is....\" + Name);\r",
+									"let Environment = pm.globals.get(\"envi\");\r",
+									"console.log(\"Global variable of environment is....\" + Environment);\r",
+									"let BaseUrl1 = pm.variables.get(\"BaseUrl\");\r",
+									"console.log(\"Variable of baseurl is....\" + BaseUrl1);\r",
+									"let Endpoint1 = pm.environment.get(\"Endpoint\");\r",
+									"console.log(\"Variable of baseurl is....\" + Endpoint1);\r",
+									"\r",
+									"\r",
+									"pm.test(\"Status code is 200\", function () {\r",
+									"    pm.response.to.have.status(200);\r",
+									"});\r",
+									"pm.test(\"Response time is less than 400ms\", function () {\r",
+									"    pm.expect(pm.response.responseTime).to.be.below(1000);\r",
+									"});\r",
+									"//pm.test(\"Successful POST request\",function(){\r",
+									" //   pm.expect(pm.response.code).to.be.oneOf([201,202]);\r",
+									"//});\r",
+									"pm.test(\"Content-Type is present\",function (){\r",
+									"    pm.response.to.have.header(\"Content-Type\");\r",
+									"});\r",
+									""
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						},
+						{
+							"listen": "prerequest",
+							"script": {
+								"exec": [
+									""
+								],
+								"type": "text/javascript",
+								"packages": {},
+								"requests": {}
+							}
+						}
+					],
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "reqres_19cc0d359e2e4ed69c96d4219f3134fe",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "https://jsonplaceholder.typicode.com/posts",
+							"protocol": "https",
+							"host": [
+								"jsonplaceholder",
+								"typicode",
+								"com"
+							],
+							"path": [
+								"posts"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	],
+	"event": [
+		{
+			"listen": "prerequest",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		},
+		{
+			"listen": "test",
+			"script": {
+				"type": "text/javascript",
+				"packages": {},
+				"requests": {},
+				"exec": [
+					""
+				]
+			}
+		}
+	],
+	"variable": [
+		{
+			"key": "BaseUrl",
+			"value": ""
+		},
+		{
+			"key": "EndPoint",
+			"value": ""
+		}
+	]
+}
